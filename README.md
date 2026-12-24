@@ -1,4 +1,10 @@
-hello
+Hello. I'm Taran :) 
+I'm currently a CSE student at vnrvjiet. 
+
+I'm an artist and i'm into 2D animantion and a little bit of gamedev(i'm still learning).
+I'm prepping for Masters, so I'll probably be putting my projects here.
+
+
 
 <!--
 **Taran-Thalla/Taran-Thalla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

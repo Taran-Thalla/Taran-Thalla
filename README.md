@@ -1,4 +1,4 @@
-Hello. I'm Taran :) 
+Hello. I'm Taran :) \n
 I'm currently a CSE student at vnrvjiet. 
 
 I'm an artist and i'm into 2D animantion and a little bit of gamedev(i'm still learning).

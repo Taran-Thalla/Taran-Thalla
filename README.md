@@ -2,7 +2,7 @@ Hello. I'm Taran :)
 
 I'm currently a CSE student at vnrvjiet. 
 
-I'm an artist and i'm into 2D animantion and a little bit of gamedev(i'm still learning).
+I'm an artist and i'm into 2D animation and a little bit of gamedev(i'm still learning).
 I'm prepping for Masters, so I'll probably be putting my projects here.
 
 
